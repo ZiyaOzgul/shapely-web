@@ -1,10 +1,22 @@
 import type { Metadata } from "next";
 import PageLayout from "@/components/landing/PageLayout";
+import { Database, Cpu, ShieldCheck, Plug, UserCheck, Mail } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Privacy Policy – Shapely",
   description: "How Shapely collects, uses, and protects your data.",
 };
+
+function SectionHeading({ icon, children }: { icon: React.ReactNode; children: React.ReactNode }) {
+  return (
+    <div className="flex items-center gap-3 mt-10 mb-3">
+      <div className="w-8 h-8 rounded-lg bg-[#5865F2]/10 flex items-center justify-center shrink-0">
+        {icon}
+      </div>
+      <h2 className="text-lg font-semibold text-[#191C1D]">{children}</h2>
+    </div>
+  );
+}
 
 export default function PrivacyPage() {
   return (
@@ -18,7 +30,9 @@ export default function PrivacyPage() {
         and the choices you have. By using Shapely, you agree to the practices described here.
       </p>
 
-      <h2 className="text-lg font-semibold text-[#191C1D] mt-8 mb-2">1. Information We Collect</h2>
+      <SectionHeading icon={<Database size={16} className="text-[#5865F2]" />}>
+        1. Information We Collect
+      </SectionHeading>
       <p className="text-[#434656] leading-relaxed text-sm">
         We collect information you provide directly — such as your name, email address, and password
         when you create an account. We also collect usage data (features used, transformations
@@ -26,7 +40,9 @@ export default function PrivacyPage() {
         submit for transformation. We do not sell your data to third parties.
       </p>
 
-      <h2 className="text-lg font-semibold text-[#191C1D] mt-8 mb-2">2. How We Use Your Information</h2>
+      <SectionHeading icon={<Cpu size={16} className="text-[#5865F2]" />}>
+        2. How We Use Your Information
+      </SectionHeading>
       <p className="text-[#434656] leading-relaxed text-sm">
         Your data is used to provide and improve the Shapely service, including processing your
         text through our AI engine, syncing your transformation history across devices, personalising
@@ -34,7 +50,9 @@ export default function PrivacyPage() {
         support responses to you.
       </p>
 
-      <h2 className="text-lg font-semibold text-[#191C1D] mt-8 mb-2">3. Data Storage & Security</h2>
+      <SectionHeading icon={<ShieldCheck size={16} className="text-[#5865F2]" />}>
+        3. Data Storage &amp; Security
+      </SectionHeading>
       <p className="text-[#434656] leading-relaxed text-sm">
         Your account and history data is stored in Google Firebase / Cloud Firestore. Firebase
         encrypts data at rest and in transit. We apply industry-standard security practices and
@@ -42,7 +60,9 @@ export default function PrivacyPage() {
         is 100% secure, and we cannot guarantee absolute security.
       </p>
 
-      <h2 className="text-lg font-semibold text-[#191C1D] mt-8 mb-2">4. Third-Party Services</h2>
+      <SectionHeading icon={<Plug size={16} className="text-[#5865F2]" />}>
+        4. Third-Party Services
+      </SectionHeading>
       <p className="text-[#434656] leading-relaxed text-sm">
         Shapely integrates with the following third-party services to deliver its functionality:
       </p>
@@ -52,14 +72,18 @@ export default function PrivacyPage() {
         <li><span className="font-medium text-[#191C1D]">Adapty</span> — manages Pro subscription billing and entitlements.</li>
       </ul>
 
-      <h2 className="text-lg font-semibold text-[#191C1D] mt-8 mb-2">5. Your Rights</h2>
+      <SectionHeading icon={<UserCheck size={16} className="text-[#5865F2]" />}>
+        5. Your Rights
+      </SectionHeading>
       <p className="text-[#434656] leading-relaxed text-sm">
         You may request access to, correction of, or deletion of your personal data at any time.
         To delete your account and associated data, use the &quot;Delete Account&quot; option in the app&apos;s
         Profile settings. For data export or other requests, contact us at the address below.
       </p>
 
-      <h2 className="text-lg font-semibold text-[#191C1D] mt-8 mb-2">6. Contact</h2>
+      <SectionHeading icon={<Mail size={16} className="text-[#5865F2]" />}>
+        6. Contact
+      </SectionHeading>
       <p className="text-[#434656] leading-relaxed text-sm">
         Questions about this policy?{" "}
         <a href="/contact" className="text-[#5865F2] hover:underline">

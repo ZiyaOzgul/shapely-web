@@ -6,7 +6,6 @@ import {
   LayoutGrid,
   SlidersHorizontal,
   Clock,
-  SunMoon,
   Globe,
 } from "lucide-react";
 
@@ -23,18 +22,13 @@ const features = [
   },
   {
     icon: <SlidersHorizontal size={20} className="text-white" />,
-    title: "3 Tone Modes",
-    body: "Professional for business. Creative for standout content. Friendly for human connection. One tap to switch.",
+    title: "7 Tone Modes",
+    body: "Professional, Friendly, Formal, Editorial, Casual, Persuasive, or Inspirational. One tap to switch — every combination works.",
   },
   {
     icon: <Clock size={20} className="text-white" />,
     title: "Content History",
     body: "Every transformation is saved. Review, copy, or refine past results at any time with full cloud sync.",
-  },
-  {
-    icon: <SunMoon size={20} className="text-white" />,
-    title: "Dark & Light Mode",
-    body: "A beautiful interface that adapts to your preference — the deep navy dark theme or a clean light mode.",
   },
   {
     icon: <Globe size={20} className="text-white" />,

@@ -36,17 +36,23 @@ export default function HeroSection() {
           </h1>
 
           <p className="text-[#434656] text-lg leading-relaxed max-w-xl mb-8">
-            Powered with Shapely AI — write once, choose your platform, pick
-            your tone. LinkedIn, Twitter, WhatsApp, Email and 8 more.
-            Professional, Creative, or Friendly.
+            Powered with Shapely AI — write once, choose your platform and tone.
+            LinkedIn, Twitter, WhatsApp, Email and 8 more. 7 tones from
+            Professional to Inspirational.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 mb-10">
+          <div className="flex flex-wrap gap-3 mb-10">
             <a
               href="#"
               className="bg-gradient-to-r from-[#5865F2] to-[#571BC1] rounded-full px-8 py-4 text-base font-semibold text-white hover:opacity-90 transition-opacity text-center"
             >
               Download on App Store
+            </a>
+            <a
+              href="#"
+              className="border border-black/15 rounded-full px-8 py-4 text-base font-semibold text-[#191C1D] hover:bg-black/5 transition-colors text-center"
+            >
+              Get it on Google Play
             </a>
             <a
               href="#how-it-works"
@@ -60,11 +66,9 @@ export default function HeroSection() {
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-gray-400 font-medium">
             <span>12 Platforms</span>
             <span className="text-gray-300">·</span>
-            <span>3 Tones</span>
+            <span>7 Tones</span>
             <span className="text-gray-300">·</span>
             <span>5 Languages</span>
-            <span className="text-gray-300">·</span>
-            <span>Dark &amp; Light Mode</span>
           </div>
         </motion.div>
 
@@ -115,11 +119,11 @@ export default function HeroSection() {
             </div>
 
             {/* Tone selector */}
-            <div className="flex gap-2 mb-4">
-              {["Professional", "Creative", "Friendly"].map((tone, i) => (
+            <div className="flex flex-wrap gap-1.5 mb-4">
+              {["Professional", "Friendly", "Formal", "Editorial", "Casual", "Persuasive", "Inspirational"].map((tone, i) => (
                 <button
                   key={tone}
-                  className={`flex-1 rounded-lg py-1.5 text-xs font-semibold border ${
+                  className={`rounded-lg px-2.5 py-1 text-xs font-semibold border ${
                     i === 0
                       ? "bg-[#5865F2]/10 border-[#5865F2]/30 text-[#5865F2]"
                       : "border-black/10 text-gray-400"

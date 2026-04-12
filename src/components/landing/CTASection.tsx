@@ -29,7 +29,7 @@ export default function CTASection() {
           Shapely AI.
         </p>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
+        <div className="flex flex-wrap items-center justify-center gap-4 mb-10">
           <a
             href="#"
             className="bg-white text-[#571BC1] font-bold rounded-full px-8 py-4 text-base hover:bg-white/90 transition-colors"
@@ -38,9 +38,9 @@ export default function CTASection() {
           </a>
           <a
             href="#"
-            className="text-white font-semibold text-base hover:underline transition-all"
+            className="bg-white/15 border border-white/30 text-white font-bold rounded-full px-8 py-4 text-base hover:bg-white/25 transition-colors"
           >
-            Learn More
+            Get it on Google Play
           </a>
         </div>
 
